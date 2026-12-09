@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 14,944 · **Forks**: 3,853 · **Open issues**: 6,476 · **Contributors**: 1,030
+- **Stars**: 14,952 · **Forks**: 3,847 · **Open issues**: 6,478 · **Contributors**: 1,030
 
 ## Totals (cumulative)
 
-- **Releases**: 85 · **Merged PRs**: 6250 · **Open PRs**: 283 · **Closed issues**: 5787 · **Open issues**: 689 · **Commits**: 17983
+- **Releases**: 85 · **Merged PRs**: 6250 · **Open PRs**: 286 · **Closed issues**: 5787 · **Open issues**: 691 · **Commits**: 17983
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 35 | 73 | 13 | 15 | 79 |
-| last60d | 2026-10-09 | 1 | 73 | 135 | 27 | 33 | 173 |
-| 90d | 2026-09-09 | 1 | 111 | 187 | 39 | 50 | 256 |
-| last180d | 2026-06-11 | 3 | 275 | 242 | 86 | 73 | 643 |
-| 360d | 2025-12-13 | 4 | 534 | 262 | 154 | 103 | 1075 |
-| last720d | 2024-12-18 | 11 | 998 | 276 | 378 | 171 | 1562 |
+| 30d | 2026-11-09 | 0 | 33 | 77 | 13 | 17 | 79 |
+| last60d | 2026-10-10 | 1 | 73 | 137 | 27 | 35 | 173 |
+| 90d | 2026-09-10 | 1 | 111 | 189 | 38 | 51 | 256 |
+| last180d | 2026-06-12 | 3 | 275 | 245 | 86 | 75 | 643 |
+| 360d | 2025-12-14 | 4 | 532 | 265 | 154 | 105 | 1075 |
+| last720d | 2024-12-19 | 11 | 998 | 279 | 378 | 173 | 1561 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for pytest lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:34:16Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:09:36Z._
