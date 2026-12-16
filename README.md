@@ -14,12 +14,12 @@ x install pytest
 
 ## Code insight
 
-Total: **144,679** lines of code across **599** files in the top 5 languages.
+Total: **144,697** lines of code across **601** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 100,666 | 4,318 | 14,402 | 274 |
-| ReStructuredText | 42,310 | 0 | 20,127 | 305 |
+| Python | 100,682 | 4,318 | 14,408 | 274 |
+| ReStructuredText | 42,312 | 0 | 20,127 | 307 |
 | Svg | 845 | 70 | 25 | 12 |
 | Toml | 564 | 86 | 27 | 1 |
 | Ini | 208 | 37 | 23 | 7 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `9.2.0` (2026-10-27)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-16
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 14,886 · **Forks**: 3,886 · **Open issues**: 6,484 · **Contributors**: 1,033
+- **Stars**: 14,893 · **Forks**: 3,885 · **Open issues**: 6,485 · **Contributors**: 1,034
 
 ## Totals (cumulative)
 
-- **Releases**: 85 · **Merged PRs**: 6261 · **Open PRs**: 312 · **Closed issues**: 5790 · **Open issues**: 694 · **Commits**: 18002
+- **Releases**: 85 · **Merged PRs**: 6263 · **Open PRs**: 311 · **Closed issues**: 5791 · **Open issues**: 694 · **Commits**: 18013
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 36 | 97 | 14 | 18 | 80 |
-| last60d | 2026-10-16 | 1 | 74 | 152 | 27 | 36 | 175 |
-| 90d | 2026-09-16 | 1 | 105 | 208 | 38 | 49 | 244 |
-| last180d | 2026-06-18 | 2 | 264 | 269 | 80 | 77 | 639 |
-| 360d | 2025-12-20 | 4 | 539 | 291 | 155 | 107 | 1098 |
-| last720d | 2024-12-25 | 11 | 1007 | 305 | 378 | 176 | 1578 |
+| 30d | 2026-11-16 | 0 | 36 | 94 | 14 | 17 | 91 |
+| last60d | 2026-10-17 | 1 | 76 | 149 | 28 | 36 | 186 |
+| 90d | 2026-09-17 | 1 | 104 | 201 | 38 | 45 | 255 |
+| last180d | 2026-06-19 | 2 | 262 | 268 | 81 | 77 | 650 |
+| 360d | 2025-12-21 | 4 | 540 | 290 | 155 | 107 | 1109 |
+| last720d | 2024-12-26 | 11 | 1008 | 304 | 379 | 176 | 1589 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for pytest lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:56:46Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T13:53:15Z._
