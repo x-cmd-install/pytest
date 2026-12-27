@@ -24,6 +24,16 @@ x install pytest
 | Toml | 568 | 91 | 27 | 1 |
 | Ini | 210 | 38 | 23 | 7 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **7.9 / 10**
+
+评分最低的几项:
+
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Fuzzing** (0/10) — project is not fuzzed
+- **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/pytest-dev/pytest>
@@ -38,22 +48,22 @@ x install pytest
 
 ## 流行度
 
-- **Star**: 15,048 · **Fork**: 3,900 · **开放 issue**: 6,499 · **贡献者**: 1,064
+- **Star**: 15,065 · **Fork**: 3,916 · **开放 issue**: 6,502 · **贡献者**: 1,064
 
 ## 累计统计
 
-- **发布数**: 85 · **已合并 PR**: 6330 · **开放 PR**: 295 · **已关闭 issue**: 5835 · **开放 issue**: 664 · **提交数**: 18180
+- **发布数**: 85 · **已合并 PR**: 6330 · **开放 PR**: 309 · **已关闭 issue**: 5835 · **开放 issue**: 667 · **提交数**: 18180
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 71 | 94 | 16 | 20 | 232 |
-| last60d | 2026-10-27 | 1 | 117 | 133 | 36 | 34 | 338 |
-| 90d | 2026-09-27 | 1 | 160 | 178 | 48 | 41 | 433 |
-| last180d | 2026-06-29 | 1 | 311 | 253 | 90 | 73 | 825 |
-| 360d | 2025-12-31 | 4 | 594 | 275 | 170 | 101 | 1292 |
-| last720d | 2025-01-05 | 11 | 1070 | 288 | 397 | 167 | 1748 |
+| 30d | 2026-11-27 | 0 | 69 | 107 | 15 | 21 | 179 |
+| last60d | 2026-10-28 | 0 | 115 | 144 | 34 | 34 | 307 |
+| 90d | 2026-09-28 | 1 | 158 | 188 | 48 | 44 | 426 |
+| last180d | 2026-06-30 | 1 | 311 | 267 | 90 | 76 | 819 |
+| 360d | 2026-01-01 | 4 | 594 | 288 | 170 | 104 | 1289 |
+| last720d | 2025-01-06 | 11 | 1069 | 302 | 396 | 169 | 1746 |
 
 ## Release 资产
 
@@ -71,4 +81,4 @@ pytest 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261226.yml` · 2026-12-26T05:47:08Z._
+_数据快照: `data/card/261227.yml` · 2026-12-27T05:33:34Z._
