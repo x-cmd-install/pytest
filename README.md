@@ -24,16 +24,6 @@ Total: **149,408** lines of code across **659** files in the top 5 languages.
 | Toml | 568 | 91 | 27 | 1 |
 | Ini | 210 | 38 | 23 | 7 |
 
-## OpenSSF Scorecard
-
-Overall score: **7.9 / 10**
-
-Lowest-scoring checks:
-
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Fuzzing** (0/10) — project is not fuzzed
-- **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
-
 ## Source
 
 - **Upstream**: <https://github.com/pytest-dev/pytest>
@@ -48,22 +38,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,115 · **Forks**: 3,950 · **Open issues**: 6,516 · **Contributors**: 1,074
+- **Stars**: 15,132 · **Forks**: 3,951 · **Open issues**: 6,520 · **Contributors**: 1,073
 
 ## Totals (cumulative)
 
-- **Releases**: 85 · **Merged PRs**: 6342 · **Open PRs**: 318 · **Closed issues**: 5854 · **Open issues**: 662 · **Commits**: 18215
+- **Releases**: 85 · **Merged PRs**: 6341 · **Open PRs**: 316 · **Closed issues**: 5859 · **Open issues**: 661 · **Commits**: 18215
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 63 | 119 | 20 | 25 | 203 |
-| last60d | 2026-10-31 | 0 | 117 | 156 | 40 | 37 | 336 |
-| 90d | 2026-10-01 | 1 | 168 | 198 | 59 | 47 | 460 |
-| last180d | 2026-07-03 | 1 | 321 | 276 | 102 | 78 | 858 |
-| 360d | 2026-01-04 | 4 | 604 | 297 | 182 | 105 | 1328 |
-| last720d | 2025-01-09 | 11 | 1078 | 311 | 406 | 169 | 1772 |
+| 30d | 2026-12-01 | 0 | 62 | 116 | 21 | 24 | 203 |
+| last60d | 2026-11-01 | 0 | 112 | 152 | 41 | 36 | 336 |
+| 90d | 2026-10-02 | 1 | 166 | 195 | 60 | 47 | 460 |
+| last180d | 2026-07-04 | 1 | 320 | 274 | 102 | 78 | 858 |
+| 360d | 2026-01-05 | 4 | 603 | 295 | 183 | 105 | 1328 |
+| last720d | 2025-01-10 | 11 | 1075 | 309 | 405 | 169 | 1772 |
 
 ## Release assets
 
@@ -81,4 +71,4 @@ Install metadata for pytest lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:08:59Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:08:57Z._
