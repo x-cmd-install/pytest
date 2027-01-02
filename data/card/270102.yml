@@ -1,0 +1,166 @@
+about:
+  description: "The pytest framework makes it easy to write small tests, yet scales to support complex functional testing"
+  license: MIT
+  homepage: https://pytest.org
+  head: 38878cd
+  archived: false
+  latestVersion: "9.2.0"
+  latestRelease: "9.2.0"
+  latestPrerelease: "8.1.0"
+  collectedAt: 2027-01-02T06:07:05Z
+timeline:
+  created: 2015-06-15
+  lastCommit: 2026-12-31
+  lastVersion: 2026-10-27
+  lastRelease: 2026-10-27
+  lastPrerelease: 2024-03-03
+popularity:
+  star: 15173
+  watcher: 239
+  fork: 3967
+  release: 85
+  contributor: 1075
+  pullRequest: 8171
+  issue: 6526
+language:
+  Python: 4178428
+  Gherkin: 192
+totalBytes: 4178620
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 0
+    mergedPR: 63
+    openPR: 122
+    closedIssue: 20
+    openIssue: 30
+    commit: 216
+  last60d:
+    since: 2026-11-03
+    release: 0
+    mergedPR: 114
+    openPR: 160
+    closedIssue: 41
+    openIssue: 41
+    commit: 351
+  last90d:
+    since: 2026-10-04
+    release: 1
+    mergedPR: 168
+    openPR: 201
+    closedIssue: 60
+    openIssue: 52
+    commit: 479
+  last180d:
+    since: 2026-07-06
+    release: 1
+    mergedPR: 319
+    openPR: 282
+    closedIssue: 101
+    openIssue: 84
+    commit: 877
+  last360d:
+    since: 2026-01-07
+    release: 4
+    mergedPR: 606
+    openPR: 303
+    closedIssue: 181
+    openIssue: 110
+    commit: 1346
+  last720d:
+    since: 2025-01-12
+    release: 11
+    mergedPR: 1074
+    openPR: 317
+    closedIssue: 405
+    openIssue: 174
+    commit: 1777
+total:
+  release: 85
+  mergedPR: 6345
+  openPR: 324
+  closedIssue: 5860
+  openIssue: 666
+  commit: 18232
+---
+path: /home/runner/.x-repo/github.com/pytest-dev/pytest
+collectedAt: 2027-01-02T06:07:15Z
+loc:
+  Python:
+    code: 105512
+    comments: 4459
+    blanks: 14933
+    files: 274
+  ReStructuredText:
+    code: 42568
+    comments: 0
+    blanks: 20197
+    files: 368
+  Svg:
+    code: 845
+    comments: 70
+    blanks: 25
+    files: 12
+  Toml:
+    code: 568
+    comments: 91
+    blanks: 27
+    files: 1
+  Ini:
+    code: 210
+    comments: 38
+    blanks: 23
+    files: 7
+  Makefile:
+    code: 27
+    comments: 8
+    blanks: 8
+    files: 1
+  Css:
+    code: 18
+    comments: 2
+    blanks: 1
+    files: 1
+  Yaml:
+    code: 15
+    comments: 2
+    blanks: 3
+    files: 2
+  Json:
+    code: 12
+    comments: 0
+    blanks: 0
+    files: 2
+  Html:
+    code: 7
+    comments: 0
+    blanks: 0
+    files: 1
+  Gherkin:
+    code: 6
+    comments: 0
+    blanks: 3
+    files: 1
+  Autoconf:
+    code: 1
+    comments: 4
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 64
+    blanks: 22
+    files: 2
+  Text:
+    code: 0
+    comments: 31
+    blanks: 3
+    files: 4
+total:
+  code: 149789
+  comments: 4769
+  blanks: 35245
+  files: 677
+---
+
+---
